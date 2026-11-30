@@ -163,3 +163,6 @@ openx.com, 559792583, RESELLER, 6a698e2ec38604c6
 unity.com, 8381437, DIRECT, 96cabb5fbdde37a7
 voisetech.com, 1066, RESELLER
 targetbetter.com, 82228, RESELLER
+
+
+vungle.com, 6b042b4499868b3b5efc9a01, DIRECT, c107d686becd2d77
